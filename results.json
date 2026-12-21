@@ -1,0 +1,104 @@
+{
+  "small": {
+    "bidding": {
+      "mean": 0.9843,
+      "worst": 0.8879
+    },
+    "boss": {
+      "mean": 0.9843,
+      "worst": 0.8879
+    },
+    "nearest": {
+      "mean": 0.8487,
+      "worst": 0.5295
+    }
+  },
+  "large": [
+    {
+      "network": "all",
+      "lost": 0.0,
+      "rounds": 6.2,
+      "share_of_boss": 0.9994
+    },
+    {
+      "network": "all",
+      "lost": 0.3,
+      "rounds": 8.6,
+      "share_of_boss": 0.9996
+    },
+    {
+      "network": "all",
+      "lost": 0.6,
+      "rounds": 11.9,
+      "share_of_boss": 0.9996
+    },
+    {
+      "network": "random",
+      "lost": 0.0,
+      "rounds": 23.1,
+      "share_of_boss": 0.9989
+    },
+    {
+      "network": "random",
+      "lost": 0.3,
+      "rounds": 28.9,
+      "share_of_boss": 0.9988
+    },
+    {
+      "network": "random",
+      "lost": 0.6,
+      "rounds": 46.8,
+      "share_of_boss": 0.9992
+    },
+    {
+      "network": "ring",
+      "lost": 0.0,
+      "rounds": 43.8,
+      "share_of_boss": 0.9996
+    },
+    {
+      "network": "ring",
+      "lost": 0.3,
+      "rounds": 58.8,
+      "share_of_boss": 0.9994
+    },
+    {
+      "network": "ring",
+      "lost": 0.6,
+      "rounds": 101.4,
+      "share_of_boss": 0.9991
+    },
+    {
+      "network": "line",
+      "lost": 0.0,
+      "rounds": 60.6,
+      "share_of_boss": 0.9995
+    },
+    {
+      "network": "line",
+      "lost": 0.3,
+      "rounds": 80.9,
+      "share_of_boss": 0.9998
+    },
+    {
+      "network": "line",
+      "lost": 0.6,
+      "rounds": 151.5,
+      "share_of_boss": 0.9995
+    }
+  ],
+  "three_of_20_silent_whole": {
+    "cases": 15,
+    "rounds": 27.3,
+    "jobs_lost": 9.2,
+    "jobs_left_undone": 0,
+    "jobs_done_twice": 0
+  },
+  "three_of_20_silent_cut_in_two": {
+    "cases": 25,
+    "rounds": 0,
+    "jobs_lost": 8.7,
+    "jobs_left_undone": 0.4,
+    "jobs_done_twice": 12.8
+  }
+}
